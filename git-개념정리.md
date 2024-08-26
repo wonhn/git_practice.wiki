@@ -8,8 +8,8 @@
 <br/>
 <div>
     레포지토리 만들기<br/>
-``$git init``
-``Initialized empty Git repository in [git root]/.git``
+    $git init<br/>
+    Initialized empty Git repository in [git root]/.git
     <ul>
         <li>비어있는 레포지토리를 생성했다.</li>
         <li>하위에 .git디렉토리가 생성됨</li>
